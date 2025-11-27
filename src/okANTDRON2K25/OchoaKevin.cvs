@@ -1,0 +1,11 @@
+Geoposicion ;Lunes  ;Martes  ;Miercoles ;Jueves  ;Viernes  ;TipoArsenal
+Coord-01;     01-02 ;        ;          ;        ;         ;aaa
+Coord-07;           ;        ; 03-06    ;        ;         ;abccc
+Coord-02;           ; 02-04  ;          ;        ;         ;ab
+Coord-06;           ;        ;          ; 04-08  ;         ;abcdtt
+Coord-09;     01-02 ;        ;          ;        ;         ;abcddd
+Coord-04;           ;        ;          ; 04-08  ;         ;abc
+Coord-01;     01-02 ;        ;          ;        ;         ;aaa
+Coord-02;           ; 02-04  ;          ;        ;         ;ab
+Coord-07;           ;        ; 03-06    ;        ;         ;abccc
+Coord-09;     01-02 ;        ;          ;        ;         ;abcddd
